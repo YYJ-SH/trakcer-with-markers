@@ -1,0 +1,5 @@
+{"timestamp": "2025-09-23T14:43:18.630681", "event_type": "click", "position": {"x": 1496, "y": 559}, "button": "left", "count": 1}
+{"timestamp": "2025-09-23T14:43:20.078410", "event_type": "click", "position": {"x": 1526, "y": 641}, "button": "left", "count": 2}
+{"timestamp": "2025-09-23T14:43:21.518323", "event_type": "click", "position": {"x": 1793, "y": 34}, "button": "left", "count": 3}
+{"timestamp": "2025-09-23T14:43:23.212378", "event_type": "click", "position": {"x": 1653, "y": 357}, "button": "left", "count": 4}
+{"timestamp": "2025-09-23T14:43:24.910128", "event_type": "click", "position": {"x": 2970, "y": 853}, "button": "left", "count": 5}
